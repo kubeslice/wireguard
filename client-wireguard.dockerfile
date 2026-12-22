@@ -1,5 +1,5 @@
-FROM alpine:3.18
-RUN apk add --no-cache wireguard-tools bash
+FROM alpine:3.24
+RUN apk upgrade --no-cache && apk add --no-cache wireguard-tools bash
 
 COPY /client/scripts/wait-for-file.sh /usr/local/bin/wait-for-file.sh
 COPY /client/scripts/entrypoint.sh     /usr/local/bin/entrypoint.sh
